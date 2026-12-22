@@ -1,0 +1,26 @@
+{
+  "author" : "LSNguyen",
+  "categories" : [
+    {
+      "items" : [
+        {
+          "author" : "Vietnam Type Foundry",
+          "description" : "Phông không chân hiện đại, hỗ trợ tiếng Việt đầy đủ.",
+          "name" : "Be Vietnam Pro Regular",
+          "preview" : "",
+          "url" : "https://github.com/google/fonts/raw/main/ofl/bevietnampro/BeVietnamPro-Regular.ttf"
+        },
+        {
+          "author" : "Rasmus Andersson",
+          "description" : "Phông giao diện rõ nét, dễ đọc trên màn hình nhỏ.",
+          "name" : "Inter Regular",
+          "preview" : "",
+          "url" : "https://github.com/google/fonts/raw/main/ofl/inter/Inter%5Bopsz%2Cwght%5D.ttf"
+        }
+      ],
+      "title" : "Font tiếng Việt"
+    }
+  ],
+  "description" : "Kho phông chữ tiếng Việt dành cho ZaloLiquidGlass.",
+  "name" : "ZaloLiquidGlass Fonts Repo"
+}
